@@ -13,7 +13,7 @@
 "Mod+M" = "spawn spotify-launcher"
 "Mod+Alt+L" = "spawn noctalia msg session lock"
 "Mod+Alt+Q" = "spawn noctalia msg panel-toggle session"
-"Mod+E" = "spawn nautilus"
+"Mod+E" = "spawn luciole"
 
 # Media Controls
 "XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up 2", allow_when_locked = true }
