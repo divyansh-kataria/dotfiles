@@ -41,7 +41,6 @@ COMMON_PACKAGES=(
     yt-dlp
     luciole
     yazi
-    nautilus
     gvfs-mtp
     gparted
     nodejs
@@ -49,7 +48,6 @@ COMMON_PACKAGES=(
     stylua
     python-pipx
     brave-origin-bin
-    gnome-tweaks
     capitaine-cursors
     qbittorrent
     ttf-jetbrains-mono-nerd
