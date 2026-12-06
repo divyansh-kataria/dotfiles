@@ -39,6 +39,7 @@ COMMON_PACKAGES=(
     neovim
     mpv
     yt-dlp
+    luciole
     yazi
     nautilus
     gvfs-mtp
