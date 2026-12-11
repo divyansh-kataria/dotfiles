@@ -24,6 +24,10 @@ match.app_id = ["firefox", "librewolf", "zen", "brave", "helium", "org.ladybird.
 default_maximize = true
 
 [[window_rule]]
+match.app_id = "^zen"
+blur_ignore_alpha = 0.01
+
+[[window_rule]]
 match.app_id = ["code", "codium", "obsidian"]
 default_maximize = true
 opacity = 0.88
