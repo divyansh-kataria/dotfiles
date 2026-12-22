@@ -25,8 +25,3 @@ offset_y = 4
 [colors]
 shadow = "#00000055"
 
-[colors.border]
-focused = "#7aa2f7FF"
-unfocused = "#00000000"
-outer = "#00000000"
-
