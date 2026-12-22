@@ -1,4 +1,5 @@
 config/nvim/lazy-lock.json
+config/kitty/themes/noctalia.conf
 config/luciole/colors.toml
 config/umbriel/noctalia.toml
 
