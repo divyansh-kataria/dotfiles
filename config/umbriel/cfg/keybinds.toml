@@ -7,7 +7,7 @@
 "Mod+I" = "spawn noctalia msg settings-toggle"
 "Mod+Shift+Return" = "spawn noctalia msg panel-toggle wallpaper"
 "Mod+V" = "spawn noctalia msg panel-toggle clipboard"
-#"Mod+Period" = "spawn noctalia msg panel-toggle launcher /emo"
+"Mod+Semicolon" = "spawn noctalia msg panel-toggle launcher /emo"
 "Mod+Shift+M" = "spawn noctalia msg panel-toggle control-center system"
 "Mod+B" = "spawn firefox"
 "Mod+M" = "spawn spotify-launcher"
@@ -30,6 +30,7 @@
 
 # Window Movement and Focus
 "Mod+Q" = { action = "window-close", repeat = false }
+"Mod+Shift+Q" = { action = "window-kill", repeat = false }
 
 "Mod+Left" = "window-focus-left"
 "Mod+Down" = "window-focus-down"
@@ -40,10 +41,14 @@
 "Mod+K" = "window-focus-up"
 "Mod+L" = "window-focus-right"
 "Mod+F1" = "window-focus-next"
+"Mod+WheelUp" = "window-focus-left"
+"Mod+WheelDown" = "window-focus-right"
 "Mod+Shift+Left" = "column-move-left"
 "Mod+Shift+Down" = "window-move-down"
 "Mod+Shift+Up" = "window-move-up"
 "Mod+Shift+Right" = "column-move-right"
+"Mod+Shift+WheelUp" = "column-move-left"
+"Mod+Shift+WheelDown" = "column-move-right"
 
 # Window state and layout
 "Mod+T" = { action = "window-toggle-floating", repeat = false }
@@ -52,8 +57,16 @@
 "Mod+Ctrl+F" = { action = "window-toggle-maximize-to-edges", repeat = false }
 "Mod+F" = { action = "window-toggle-fullscreen", repeat = false }
 "Mod+Shift+F" = { action = "window-toggle-maximize", repeat = false }
+"Mod+Alt+F" = { action = "window-toggle-windowed-fullscreen", repeat = false }
+"Mod+C" = "column-center"
 "Mod+R" = "window-cycle-primary-extent"
 "Mod+Shift+R" = "window-cycle-primary-extent-back"
+"Mod+Minus" = "window-modify-primary-extent -0.05"
+"Mod+Equal" = "window-modify-primary-extent +0.05"
+"Mod+Ctrl+Minus" = "window-modify-secondary-extent -0.05"
+"Mod+Ctrl+Equal" = "window-modify-secondary-extent +0.05"
+"Mod+Z" = { action = "window-minimize", repeat = false }
+"Mod+Shift+Z" = { action = "window-restore-minimized", repeat = false }
 "Mod+Comma" = "window-consume-left"
 "Mod+Period" = "window-consume-right"
 "Mod+Shift+Comma" = "window-consume-from-left"
@@ -61,9 +74,10 @@
 "Mod+W" = { action = "column-toggle-tabbed", repeat = false }
 "Mod+Alt+Right" = "column-focus-tab-next"
 "Mod+Alt+Left" = "column-focus-tab-previous"
-"Mod+WheelUp" = "window-focus-left"
-"Mod+WheelDown" = "window-focus-right"
 "Mod+O" = { action = "overview-toggle", repeat = false }
+"Mod+Shift+O" = { action = "overview-toggle spread", repeat = false }
+"Alt+Tab" = "spawn noctalia msg window-switcher hold"
+"Alt+Shift+Tab" = "spawn noctalia msg window-switcher hold reverse"
 
 # Workspaces
 "Mod+1" = "workspace-switch --index 1"
