@@ -15,3 +15,6 @@ files = [
 [include.optional]
 files = ["noctalia.toml"]
 
+[colors.border]
+unfocused = "#00000000"
+
