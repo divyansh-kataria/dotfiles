@@ -8,6 +8,7 @@ enabled = true
 [bar.default]
 background_opacity = 0.4499999899417162
 capsule = true
+capsule_group = []
 capsule_opacity = 0.8499999810010195
 center = [ "clock", "audio_visualizer" ]
 end = [ "tray", "notifications", "clipboard", "network", "bluetooth", "volume", "battery", "control-center" ]
@@ -283,7 +284,7 @@ telemetry_enabled = false
 builtin = "Tokyo-Night"
 
     [theme.templates]
-    builtin_ids = [ "gtk3", "gtk4", "luciole" ]
+    builtin_ids = [ "gtk3", "gtk4", "kitty", "luciole", "umbriel" ]
     community_ids = [ "yazi" ]
 
 [wallpaper]
@@ -293,16 +294,16 @@ transition_duration = 4000
 transition_on_startup = true
 
     [wallpaper.default]
-    path = "/data/Photos and Videos/Wallpapers/a_house_with_a_chair_and_a_bicycle.jpg"
+    path = "/data/Photos and Videos/Wallpapers/wallhaven-3qrdr6_1920x1080.png"
 
     [wallpaper.last]
-    path = "/data/Photos and Videos/Wallpapers/a_house_with_a_chair_and_a_bicycle.jpg"
+    path = "/data/Photos and Videos/Wallpapers/wallhaven-3qrdr6_1920x1080.png"
 
     [wallpaper.monitors.LVDS-1]
     path = "/data/Photos and Videos/Wallpapers/117497448_p0.jpg"
 
     [wallpaper.monitors.eDP-1]
-    path = "/data/Photos and Videos/Wallpapers/a_house_with_a_chair_and_a_bicycle.jpg"
+    path = "/data/Photos and Videos/Wallpapers/wallhaven-3qrdr6_1920x1080.png"
 
 [weather]
 enabled = false
