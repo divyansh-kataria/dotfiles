@@ -48,6 +48,7 @@ COMMON_PACKAGES=(
     stylua
     python-pipx
     brave-origin-bin
+    zen-browser-bin
     capitaine-cursors
     qbittorrent
     ttf-jetbrains-mono-nerd
